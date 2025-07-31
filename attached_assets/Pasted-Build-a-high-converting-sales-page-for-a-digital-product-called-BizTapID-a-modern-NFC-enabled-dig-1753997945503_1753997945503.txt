@@ -1,0 +1,75 @@
+Build a high-converting sales page for a digital product called BizTapID — a modern, NFC-enabled digital business card and virtual profile platform designed for business owners, freelancers, consultants, sales teams, and retail professionals in India, Canada, and the USA.
+
+The page should follow a modern startup aesthetic in light mode using the Inter font, with the following detailed structure and design features:
+
+✅ Page Content Requirements
+Hero Section:
+Bold headline that grabs attention and conveys transformation.
+Subheading that expands on the benefits of using BizTapID.
+CTA: "Get Started"
+Background with subtle gradient using brand color: rgb(79, 70, 229) and accent rgba(129, 140, 248, 0.7)
+Clear Value Proposition + Benefits:
+One Card, One Identity: Combine all professional profiles, contact info, and links.
+Real-Time Updates: Update anytime with instant syncing.
+Privacy Controls: Password-protect your card.
+Integrated Meeting Links: Schedule without email back-and-forth.
+Works with NFC & QR: Physical + digital reach with no app required.
+Social Proof Section:
+Include three realistic testimonial cards:
+"BizTapID made networking so easy at my trade show in Toronto! People loved the instant connection." – Neha G., Retail Consultant
+"As a business coach in Mumbai, this is the best investment I've made. My clients book calls directly from my card!" – Rajesh M., Coach
+"In California, people expect modern tools. BizTapID gave me the edge I needed." – Emily C., Marketing Strategist
+Features Section:
+Use modern card-based layout with hover animations and glass morphism effects for these features:
+Customizable Digital Profile
+WhatsApp Micro Store
+Blogs & Testimonials Showcase
+Multiple Virtual Cards
+Password Protected Views
+NFC + QR Code Compatibility
+Pricing Section:
+Layout four main pricing tiers:
+₹99/mo: 1 Virtual Profile
+₹199/mo: + Blogs & Testimonials
+₹299/mo: + Virtual Cards
+₹399/mo: + WhatsApp Micro Store
+Add-ons:
+
+Additional Virtual Cards: ₹75/mo (1–5), ₹65/mo (6–10), ₹55/mo (11+)
+Additional WhatsApp Stores: ₹299/mo each
+NFC PVC Card: ₹899 + ₹100 delivery
+Yearly Plan Offer:
+
+10% discount
+Free profile creation after template selection
+FAQ Section:
+Include at least 5 FAQs addressing:
+How NFC works without an app
+Data privacy concerns
+Real-time updates
+Multi-card management
+Delivery time for PVC cards
+Call-to-Action (Bottom):
+Reinforce CTA: "Get Started with BizTapID Today"
+Place fixed header CTA button as well.
+🎨 Design Requirements
+Font: Inter
+Theme: Light mode
+Color palette:
+Primary: rgb(79, 70, 229)
+Accent: rgba(129, 140, 248, 0.7)
+Layout: Card-based with hover animations
+Visual Style:
+Glass morphism with backdrop blur
+Gradient text effects on section headings
+Bold, large section headers
+Subtle entrance animations for each card
+Fixed header with prominent CTA
+Product Image Placeholders:
+Use 3–5 product mockup placeholders labeled:
+“Digital Profile Example”
+“QR Code Sharing”
+“NFC Card Tap Demo”
+“WhatsApp Store Interface”
+“Dashboard Settings”
+Design inspiration: https://tapni.com, but in light mode.
