@@ -35,18 +35,24 @@ export default function Header() {
           <Link href="/features" className="text-gray-600 hover:text-primary transition-colors">
             Features
           </Link>
+          <Link href="/templates" className="text-gray-600 hover:text-primary transition-colors">
+            Templates
+          </Link>
+          <Link href="/integrations" className="text-gray-600 hover:text-primary transition-colors">
+            Integrations
+          </Link>
           <button 
             onClick={() => scrollToSection('pricing')}
             className="text-gray-600 hover:text-primary transition-colors"
           >
             Pricing
           </button>
-          <button 
-            onClick={() => scrollToSection('testimonials')}
-            className="text-gray-600 hover:text-primary transition-colors"
-          >
-            Reviews
-          </button>
+          <Link href="/blog" className="text-gray-600 hover:text-primary transition-colors">
+            Blog
+          </Link>
+          <Link href="/about" className="text-gray-600 hover:text-primary transition-colors">
+            About
+          </Link>
           <button 
             onClick={() => scrollToSection('faq')}
             className="text-gray-600 hover:text-primary transition-colors"
@@ -81,18 +87,40 @@ export default function Header() {
             >
               Features
             </Link>
+            <Link 
+              href="/templates" 
+              className="block text-gray-600 hover:text-primary transition-colors"
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              Templates
+            </Link>
+            <Link 
+              href="/integrations" 
+              className="block text-gray-600 hover:text-primary transition-colors"
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              Integrations
+            </Link>
             <button 
               onClick={() => scrollToSection('pricing')}
               className="block text-gray-600 hover:text-primary transition-colors text-left w-full"
             >
               Pricing
             </button>
-            <button 
-              onClick={() => scrollToSection('testimonials')}
-              className="block text-gray-600 hover:text-primary transition-colors text-left w-full"
+            <Link 
+              href="/blog" 
+              className="block text-gray-600 hover:text-primary transition-colors"
+              onClick={() => setMobileMenuOpen(false)}
             >
-              Reviews
-            </button>
+              Blog
+            </Link>
+            <Link 
+              href="/about" 
+              className="block text-gray-600 hover:text-primary transition-colors"
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              About
+            </Link>
             <button 
               onClick={() => scrollToSection('faq')}
               className="block text-gray-600 hover:text-primary transition-colors text-left w-full"

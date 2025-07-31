@@ -100,6 +100,14 @@
     animation: bounceGentle 2s infinite;
   }
 
+  .animate-scroll-left {
+    animation: scrollLeft 60s linear infinite;
+  }
+
+  .animate-scroll-right {
+    animation: scrollRight 60s linear infinite;
+  }
+
   @keyframes fadeInUp {
     0% {
       opacity: 0;
@@ -126,6 +134,24 @@
     }
     50% {
       transform: translateY(-10px);
+    }
+  }
+
+  @keyframes scrollLeft {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  @keyframes scrollRight {
+    0% {
+      transform: translateX(-50%);
+    }
+    100% {
+      transform: translateX(0);
     }
   }
 }

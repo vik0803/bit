@@ -41,14 +41,14 @@ export default function Footer() {
                 </button>
               </li>
               <li>
-                <button className="hover:text-white transition-colors text-left">
+                <Link href="/templates" className="hover:text-white transition-colors">
                   Templates
-                </button>
+                </Link>
               </li>
               <li>
-                <button className="hover:text-white transition-colors text-left">
+                <Link href="/integrations" className="hover:text-white transition-colors">
                   Integrations
-                </button>
+                </Link>
               </li>
             </ul>
           </div>
@@ -84,14 +84,14 @@ export default function Footer() {
             <h3 className="text-lg font-semibold mb-4">Company</h3>
             <ul className="space-y-2 text-gray-400">
               <li>
-                <button className="hover:text-white transition-colors text-left">
+                <Link href="/about" className="hover:text-white transition-colors">
                   About
-                </button>
+                </Link>
               </li>
               <li>
-                <button className="hover:text-white transition-colors text-left">
+                <Link href="/blog" className="hover:text-white transition-colors">
                   Blog
-                </button>
+                </Link>
               </li>
               <li>
                 <button className="hover:text-white transition-colors text-left">
