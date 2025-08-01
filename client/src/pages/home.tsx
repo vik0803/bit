@@ -9,14 +9,42 @@ import Footer from "@/components/footer";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-gray-50">
+    <div className="min-h-screen bg-white">
       <Header />
       <HeroSection />
       <ValueProposition />
-      <div className="py-16 bg-gray-50">
+      {/* Stats Section */}
+      <section className="py-20 bg-primary text-white">
         <div className="container mx-auto px-6">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold gradient-text mb-4">See BizTapID in Action</h2>
+            <h2 className="text-4xl font-bold mb-4">Trusted by professionals worldwide</h2>
+            <p className="text-xl opacity-90">See how BizTapID is transforming business networking globally</p>
+          </div>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+              <div className="text-5xl font-bold mb-2">10K+</div>
+              <div className="text-lg opacity-90">Active Users</div>
+            </div>
+            <div>
+              <div className="text-5xl font-bold mb-2">50+</div>
+              <div className="text-lg opacity-90">Countries</div>
+            </div>
+            <div>
+              <div className="text-5xl font-bold mb-2">99.9%</div>
+              <div className="text-lg opacity-90">Uptime</div>
+            </div>
+            <div>
+              <div className="text-5xl font-bold mb-2">24/7</div>
+              <div className="text-lg opacity-90">Support</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div className="py-20 bg-gray-50">
+        <div className="container mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">See BizTapID in Action</h2>
             <p className="text-xl text-gray-600">Experience the power of modern digital networking</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -72,7 +100,7 @@ export default function Home() {
       <FeaturesSection />
       <PricingSection />
       <FAQSection />
-      <div className="py-16 bg-primary text-white">
+      <div className="py-20 bg-gray-900 text-white">
         <div className="container mx-auto px-6 text-center">
           <h2 className="text-4xl font-bold mb-6">Ready to Transform Your Networking?</h2>
           <p className="text-xl mb-8 max-w-3xl mx-auto opacity-90">
