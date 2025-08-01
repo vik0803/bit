@@ -6,6 +6,7 @@ import FeaturesSection from "@/components/features-section";
 import PricingSection from "@/components/pricing-section";
 import FAQSection from "@/components/faq-section";
 import Footer from "@/components/footer";
+import AnimatedCounter from "@/components/animated-counter";
 
 export default function Home() {
   return (
@@ -22,15 +23,31 @@ export default function Home() {
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div>
-              <div className="text-5xl font-bold mb-2">10K+</div>
+              <AnimatedCounter 
+                end={10000} 
+                suffix="+" 
+                duration={2500}
+                className="text-5xl font-bold mb-2" 
+              />
               <div className="text-lg opacity-90">Active Users</div>
             </div>
             <div>
-              <div className="text-5xl font-bold mb-2">50+</div>
+              <AnimatedCounter 
+                end={50} 
+                suffix="+" 
+                duration={2000}
+                className="text-5xl font-bold mb-2" 
+              />
               <div className="text-lg opacity-90">Countries</div>
             </div>
             <div>
-              <div className="text-5xl font-bold mb-2">99.9%</div>
+              <AnimatedCounter 
+                end={99.9} 
+                suffix="%" 
+                duration={2200}
+                decimals={1}
+                className="text-5xl font-bold mb-2" 
+              />
               <div className="text-lg opacity-90">Uptime</div>
             </div>
             <div>

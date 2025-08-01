@@ -2,6 +2,7 @@ import Header from "@/components/header";
 import Footer from "@/components/footer";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Target, Eye, Award, Users, Globe, Zap } from "lucide-react";
+import AnimatedCounter from "@/components/animated-counter";
 
 const stats = [
   { label: "Active Users", value: "10,000+", icon: Users },
@@ -118,16 +119,40 @@ export default function About() {
             <p className="text-xl opacity-90">Making a difference in professional networking worldwide</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {stats.map((stat, index) => {
-              const IconComponent = stat.icon;
-              return (
-                <div key={stat.label} className="text-center">
-                  <IconComponent className="w-12 h-12 mx-auto mb-4 opacity-80" />
-                  <div className="text-3xl font-bold mb-2">{stat.value}</div>
-                  <div className="text-lg opacity-90">{stat.label}</div>
-                </div>
-              );
-            })}
+            <div className="text-center">
+              <Users className="w-12 h-12 mx-auto mb-4 opacity-80" />
+              <AnimatedCounter 
+                end={10000} 
+                suffix="+" 
+                duration={2500}
+                className="text-3xl font-bold mb-2" 
+              />
+              <div className="text-lg opacity-90">Active Users</div>
+            </div>
+            <div className="text-center">
+              <Globe className="w-12 h-12 mx-auto mb-4 opacity-80" />
+              <AnimatedCounter 
+                end={3} 
+                duration={1500}
+                className="text-3xl font-bold mb-2" 
+              />
+              <div className="text-lg opacity-90">Countries Served</div>
+            </div>
+            <div className="text-center">
+              <Award className="w-12 h-12 mx-auto mb-4 opacity-80" />
+              <AnimatedCounter 
+                end={50000} 
+                suffix="+" 
+                duration={3000}
+                className="text-3xl font-bold mb-2" 
+              />
+              <div className="text-lg opacity-90">Cards Created</div>
+            </div>
+            <div className="text-center">
+              <Zap className="w-12 h-12 mx-auto mb-4 opacity-80" />
+              <div className="text-3xl font-bold mb-2">&lt;24hrs</div>
+              <div className="text-lg opacity-90">Response Time</div>
+            </div>
           </div>
         </div>
       </section>
